@@ -1,1 +1,4 @@
 # kucay
+konsd/
+kontl
+kon.
